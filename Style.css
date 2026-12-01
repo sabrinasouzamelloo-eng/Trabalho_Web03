@@ -1,0 +1,138 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: black;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.pagina {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 30px;
+}
+
+.menu {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 35px;
+}
+
+.menu a {
+    padding: 10px 15px;
+    border: 1px solid #444;
+    color: white;
+    text-decoration: none;
+}
+
+.menu a:hover {
+    text-decoration: underline;
+}
+
+.menu a.ativo {
+    border-color: #aaa;
+    text-decoration: underline;
+}
+
+.painel {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.personagem {
+    width: 44%;
+}
+
+.inventario {
+    flex: 1;
+    min-width: 0;
+}
+
+h1 {
+    margin: 0 0 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #444;
+    font-size: 20px;
+    font-weight: normal;
+}
+
+.linha {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+.item {
+    flex: 1;
+    min-width: 0;
+    aspect-ratio: 1;
+    padding: 8px;
+    border: 1px solid #444;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.item img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.quantidade {
+    position: absolute;
+    right: 5px;
+    bottom: 5px;
+    padding: 3px 5px;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+    background-color: black;
+    color: lightgreen;
+    font-size: 12px;
+}
+
+.zerada {
+    color: #ff6666;
+}
+
+.equipado {
+    position: absolute;
+    top: 5px;
+    left: 5px;
+    width: 20px;
+    height: 20px;
+    border: 1px solid #aaa;
+    border-radius: 50%;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 12px;
+}
+
+.marca {
+    position: absolute;
+    right: 8px;
+    bottom: 8px;
+    width: 16px;
+    color: #aaa;
+}
+
+.vazio {
+    flex-direction: column;
+    gap: 6px;
+    border-style: dashed;
+    color: #aaa;
+    font-size: 12px;
+    text-align: center;
+}
+
+.mais {
+    width: 16px;
+}
